@@ -1,0 +1,57 @@
+
+Vehicle Rental Management System
+Git and GitHub Setup
+
+Repository:
+https://github.com/khadijaalaufi/Vehicle_Rental_System
+
+Git initialization:
+git init
+
+Branches:
+main
+feature/database
+feature/API
+feature/logging
+
+Branch creation commands:
+git branch feature/database
+git branch feature/API
+git branch feature/logging
+
+Branch switching:
+git checkout main
+git checkout feature/database
+git checkout feature/API
+git checkout feature/logging
+
+Staging files:
+git add .
+
+Commit message conventions:
+feat: Adding new features
+fix: Correcting programming errors
+refactor: Improving code organization
+docs: Updating project documentation
+
+Remote repository:
+git remote add origin https://github.com/khadijaalaufi/Vehicle_Rental_System.git
+
+Git push:
+git push origin main
+git push origin feature/database
+git push origin feature/API
+git push origin feature/logging
+
+Git workflow:
+1. Create feature branches.
+2. Develop and test features.
+3. Stage and commit changes.
+4. Push changes to GitHub.
+5. Create pull requests.
+6. Merge completed features into main.
+
+Verification commands:
+git status
+git branch -a
+git log --all --oneline --graph

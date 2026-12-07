@@ -1,0 +1,23 @@
+2026-12-07 14:16:01,840 - INFO - Vehicle Rental Management System started
+2026-12-07 14:16:16,510 - INFO - Database connection established successfully
+2026-12-07 14:16:16,511 - INFO - Vehicle records retrieved successfully
+2026-12-07 14:16:16,511 - INFO - CSV import and export completed
+2026-12-07 14:16:38,090 - WARNING - Invalid rental duration entered
+2026-12-07 14:16:49,172 - ERROR - Cannot divide rental cost by zero
+2026-12-07 14:17:05,153 - INFO - Rental cost calculated successfully: 51.0 OMR
+2026-12-07 14:20:37,311 - INFO - NumExpr defaulting to 16 threads.
+2026-12-07 14:20:38,140 - INFO - Vehicle Rental System started
+2026-12-07 14:20:38,141 - INFO - Database connected successfully
+2026-12-07 14:20:38,141 - INFO - Database tables created successfully
+2026-12-07 14:20:38,144 - INFO - Vehicle added: BMW X5
+2026-12-07 14:20:38,146 - INFO - Vehicle 7 updated
+2026-12-07 14:20:38,148 - INFO - Vehicle 7 deleted
+2026-12-07 14:20:38,167 - INFO - Database records retrieved
+2026-12-07 14:20:38,169 - INFO - Logical SQL queries completed
+2026-12-07 14:20:38,183 - INFO - CSV export and import completed
+2026-12-07 14:20:38,183 - WARNING - Invalid rental rate or duration
+2026-12-07 14:20:38,183 - ERROR - Calculation failed: could not convert string to float: 'invalid'
+2026-12-07 14:20:39,717 - INFO - API integration completed
+2026-12-07 14:20:39,717 - INFO - System completed successfully
+2026-12-07 14:20:39,717 - INFO - Database connection closed
+2026-12-07 14:20:39,741 - INFO - Performance profiling completed
