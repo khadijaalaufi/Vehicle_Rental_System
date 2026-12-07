@@ -1,0 +1,7 @@
+2026-12-07 14:16:01,840 - INFO - Vehicle Rental Management System started
+2026-12-07 14:16:16,510 - INFO - Database connection established successfully
+2026-12-07 14:16:16,511 - INFO - Vehicle records retrieved successfully
+2026-12-07 14:16:16,511 - INFO - CSV import and export completed
+2026-12-07 14:16:38,090 - WARNING - Invalid rental duration entered
+2026-12-07 14:16:49,172 - ERROR - Cannot divide rental cost by zero
+2026-12-07 14:17:05,153 - INFO - Rental cost calculated successfully: 51.0 OMR
